@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Антон Ребезов</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f3f4f6;
+      color: #111827;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.45;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 24px auto;
+      background: #fff;
+      padding: 24mm 20mm;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: 215px 1fr;
+      gap: 24px;
+      align-items: start;
+      border-bottom: 2px solid #111827;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+
+    .name {
+      font-size: 30px;
+      font-weight: 700;
+      margin: 0 0 6px;
+      letter-spacing: -0.4px;
+    }
+
+    .position {
+      font-size: 17px;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    .contacts {
+      font-size: 12.5px;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    .contacts > div {
+      margin-bottom: 2px;
+    }
+
+    .photo {
+      width: 215px;
+      height: 215px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 11px;
+      color: #6b7280;
+      overflow: hidden;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin: 22px 0 10px;
+      color: #111827;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 4px;
+    }
+
+    p { margin: 0 0 8px; font-size: 13px; }
+
+    ul {
+      margin: 6px 0 0 18px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 5px;
+      font-size: 13px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .skill-block h3 {
+      font-size: 13px;
+      margin: 0 0 4px;
+    }
+
+    .skill-block p {
+      font-size: 12.5px;
+      color: #374151;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+
+    .company {
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .date {
+      font-size: 12.5px;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+
+    .job-title {
+      font-size: 13px;
+      color: #374151;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .subhead {
+      font-weight: 700;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    a {
+      color: #1f2937;
+      text-decoration: none;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page {
+        margin: 0;
+        width: 100%;
+        min-height: auto;
+        box-shadow: none;
+        padding: 16mm 17mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="photo">
+        <img src="photo.jpg" alt="Антон Ребезов" />
+      </div>
+      <div>
+        <h1 class="name">Антон Ребезов</h1>
+        <div class="position">Backend / Frontend Developer (Middle)</div>
+        <div class="contacts">
+          <div>Алматы, Казахстан · Готов к удалённой работе и релокации</div>
+          <div>Email: <a href="mailto:xpe6e3@gmail.com">xpe6e3@gmail.com</a></div>
+          <div>Telegram: <a target="_blank" href="https://t.me/ntonKZ">@ntonKZ</a></div>
+          <div>WhatsApp: <a target="_blank" href="https://wa.me/77478704750">+7-747-870-47-50</a></div>
+          <div>Телефон: +7-771-374-32-10</div>
+          <div>LinkedIn: <a href="https://www.linkedin.com/in/anton-rebezov-168023253/">linkedin.com/in/anton-rebezov-168023253</a></div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>О себе</h2>
+      <p>Backend / Frontend разработчик с коммерческим опытом разработки production IoT-систем и платформ мониторинга перевозок.</p>
+      <p>Основная специализация — backend-разработка TCP-сервисов, многопоточность, обработка телеметрии, очереди команд и работа с бинарными протоколами. Также занимаюсь разработкой SPA-интерфейсов на Vue.js, систем мониторинга и картографических интерфейсов.</p>
+    </section>
+
+    <section>
+      <h2>Ключевые навыки</h2>
+      <div class="skills">
+        <div class="skill-block">
+          <h3>Backend</h3>
+          <p>C# / .NET, TCP-сервисы, многопоточность, очереди команд, highload, бинарные протоколы, обработка телеметрии, retry / timeout</p>
+        </div>
+        <div class="skill-block">
+          <h3>Frontend</h3>
+          <p>Vue.js, HTML, CSS, SPA-интерфейсы, OpenLayers, карты, треки, маршруты, графики, UI-компоненты</p>
+        </div>
+        <div class="skill-block">
+          <h3>Инфраструктура</h3>
+          <p>Git, GitLab, CI/CD YAML, логирование, мониторинг, API-интеграции</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Опыт работы</h2>
+
+      <div class="job-header">
+        <div class="company">Институт космической техники и технологий</div>
+        <div class="date">2024 — настоящее время</div>
+      </div>
+      <div class="job-title">Инженер-программист (Frontend / Backend)</div>
+
+      <p>Разработка системы мониторинга перевозок с использованием IoT-устройств — навигационных пломб.</p>
+
+      <div class="subhead">Ключевые результаты</div>
+      <ul>
+        <li>Построил TCP-сервис обработки телеметрии с фактической производительностью ~2000 пакетов/сек в нагрузочном тестировании.</li>
+        <li>Обеспечил стабильную работу production-системы с 7000+ активных устройств.</li>
+        <li>Реализовал очередь команд с гарантией порядка в рамках одного устройства и retry-логикой.</li>
+        <li>Провёл нагрузочное тестирование с обработкой 300 000 пакетов за прогон.</li>
+        <li>Участвовал в запуске системы в коммерческую эксплуатацию.</li>
+      </ul>
+
+      <div class="two-columns">
+        <div>
+          <div class="subhead">Backend</div>
+          <ul>
+            <li>Разработал TCP-сервис приёма телеметрии и отправки команд устройствам.</li>
+            <li>Реализовал многопоточную обработку с сохранением порядка команд в рамках одного устройства.</li>
+            <li>Реализовал управление таймаутами, retry и жизненным циклом команд.</li>
+            <li>Разработал сервис интеграции с базой данных.</li>
+            <li>Добавил поддержку нескольких типов устройств через конфигурации.</li>
+            <li>Оптимизировал производительность за счёт параллелизма и управления соединениями.</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="subhead">Frontend</div>
+          <ul>
+            <li>Разработал SPA-интерфейсы для создания, редактирования и мониторинга перевозок.</li>
+            <li>Разработал интерфейсы управления складом и устройствами.</li>
+            <li>Создал интерфейсы для обработки нештатных ситуаций.</li>
+            <li>Работал с картами, маршрутами, треками и графиками.</li>
+            <li>Разработал систему уведомлений.</li>
+            <li>Создал переиспользуемую UI-библиотеку компонентов.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subhead">Инженерные практики</div>
+      <ul>
+        <li>Разработал систему логирования и мониторинга.</li>
+        <li>Создал инструмент агрегации и фильтрации логов.</li>
+        <li>Участвовал в архитектурных решениях.</li>
+        <li>Оптимизировал систему под реальные нагрузки.</li>
+      </ul>
+
+      <div class="subhead">Команда</div>
+      <p>Кросс-функциональная команда: backend, frontend, mobile, DevOps, project manager. Непосредственное взаимодействие: тимлид, backend и frontend разработчики.</p>
+    </section>
+
+    <section>
+      <h2>Проекты</h2>
+      <p><strong>Система мониторинга перевозок</strong> — закрытый коммерческий production-проект с реальными пользователями и оплатой.</p>
+      <ul>
+        <li>Обработка телеметрии и управление устройствами в реальном времени.</li>
+        <li>Исходный код недоступен по условиям конфиденциальности.</li>
+        <li>Технические детали могут быть раскрыты на интервью.</li>
+      </ul>
+    </section>
+
+    <section class="two-columns">
+      <div>
+        <h2>Образование</h2>
+        <p>Высшее образование — Менеджмент</p>
+        <p>Курсы backend-разработки — C#</p>
+      </div>
+
+      <div>
+        <h2>Языки</h2>
+        <p>Русский — родной</p>
+        <p>Английский — B1 (~IELTS 5.0)</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
