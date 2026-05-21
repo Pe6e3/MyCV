@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CV — Антон Ребезов</title>
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -21,7 +24,7 @@
       margin: 24px auto;
       background: #fff;
       padding: 24mm 20mm;
-      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
     }
 
     .header {
@@ -54,7 +57,7 @@
       line-height: 1.6;
     }
 
-    .contacts > div {
+    .contacts>div {
       margin-bottom: 2px;
     }
 
@@ -90,7 +93,10 @@
       padding-bottom: 4px;
     }
 
-    p { margin: 0 0 8px; font-size: 13px; }
+    p {
+      margin: 0 0 8px;
+      font-size: 13px;
+    }
 
     ul {
       margin: 6px 0 0 18px;
@@ -145,7 +151,7 @@
 
     .subhead {
       font-weight: 700;
-      margin-top: 10px;
+      margin-top: 20px;
       font-size: 13px;
     }
 
@@ -161,7 +167,10 @@
     }
 
     @media print {
-      body { background: #fff; }
+      body {
+        background: #fff;
+      }
+
       .page {
         margin: 0;
         width: 100%;
@@ -169,9 +178,21 @@
         box-shadow: none;
         padding: 16mm 17mm;
       }
+
+      .page-break-before {
+        break-before: page;
+        page-break-before: always;
+        padding-top: 10mm;
+      }
+
+      .avoid-break-inside {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
     }
   </style>
 </head>
+
 <body>
   <main class="page">
     <header class="header">
@@ -186,16 +207,22 @@
           <div>Email: <a href="mailto:xpe6e3@gmail.com">xpe6e3@gmail.com</a></div>
           <div>Telegram: <a target="_blank" href="https://t.me/ntonKZ">@ntonKZ</a></div>
           <div>WhatsApp: <a target="_blank" href="https://wa.me/77478704750">+7-747-870-47-50</a></div>
-          <div>Телефон: +7-771-374-32-10</div>
-          <div>LinkedIn: <a href="https://www.linkedin.com/in/anton-rebezov-168023253/">linkedin.com/in/anton-rebezov-168023253</a></div>
+          <div>Телефон: <a href="tel:+77713743210">+7-771-374-32-10</a></div>
+    
+          <div>LinkedIn: <a
+              href="https://www.linkedin.com/in/anton-rebezov-168023253/">linkedin.com/in/anton-rebezov-168023253</a>
+          </div>
         </div>
       </div>
     </header>
 
     <section>
       <h2>О себе</h2>
-      <p>Backend / Frontend разработчик с коммерческим опытом разработки production IoT-систем и платформ мониторинга перевозок.</p>
-      <p>Основная специализация — backend-разработка TCP-сервисов, многопоточность, обработка телеметрии, очереди команд и работа с бинарными протоколами. Также занимаюсь разработкой SPA-интерфейсов на Vue.js, систем мониторинга и картографических интерфейсов.</p>
+      <p>Backend / Frontend разработчик с коммерческим опытом разработки production IoT-систем и платформ мониторинга
+        перевозок.</p>
+      <p>Основная специализация — backend-разработка TCP-сервисов, многопоточность, обработка телеметрии, очереди команд
+        и работа с бинарными протоколами. Также занимаюсь разработкой SPA-интерфейсов на Vue.js, систем мониторинга и
+        картографических интерфейсов.</p>
     </section>
 
     <section>
@@ -203,7 +230,8 @@
       <div class="skills">
         <div class="skill-block">
           <h3>Backend</h3>
-          <p>C# / .NET, TCP-сервисы, многопоточность, очереди команд, highload, бинарные протоколы, обработка телеметрии, retry / timeout</p>
+          <p>C# / .NET, TCP-сервисы, многопоточность, очереди команд, highload, бинарные протоколы, обработка
+            телеметрии</p>
         </div>
         <div class="skill-block">
           <h3>Frontend</h3>
@@ -229,14 +257,15 @@
 
       <div class="subhead">Ключевые результаты</div>
       <ul>
-        <li>Построил TCP-сервис обработки телеметрии с фактической производительностью ~2000 пакетов/сек в нагрузочном тестировании.</li>
+        <li>Построил TCP-сервис обработки телеметрии с фактической производительностью ~2000 пакетов/сек в нагрузочном
+          тестировании.</li>
         <li>Обеспечил стабильную работу production-системы с 7000+ активных устройств.</li>
         <li>Реализовал очередь команд с гарантией порядка в рамках одного устройства и retry-логикой.</li>
         <li>Провёл нагрузочное тестирование с обработкой 300 000 пакетов за прогон.</li>
         <li>Участвовал в запуске системы в коммерческую эксплуатацию.</li>
       </ul>
 
-      <div class="two-columns">
+      <div class="two-columns page-break-before avoid-break-inside">
         <div>
           <div class="subhead">Backend</div>
           <ul>
@@ -271,16 +300,18 @@
       </ul>
 
       <div class="subhead">Команда</div>
-      <p>Кросс-функциональная команда: backend, frontend, mobile, DevOps, project manager. Непосредственное взаимодействие: тимлид, backend и frontend разработчики.</p>
+      <p>Кросс-функциональная команда: backend, frontend, mobile, DevOps, project manager. Непосредственное
+        взаимодействие: тимлид, backend и frontend разработчики.</p>
     </section>
 
     <section>
       <h2>Проекты</h2>
-      <p><strong>Система мониторинга перевозок</strong> — закрытый коммерческий production-проект с реальными пользователями и оплатой.</p>
+      <p><strong>Система мониторинга перевозок</strong> — закрытый коммерческий production-проект с реальными
+        пользователями и оплатой.</p>
       <ul>
         <li>Обработка телеметрии и управление устройствами в реальном времени.</li>
         <li>Исходный код недоступен по условиям конфиденциальности.</li>
-        <li>Технические детали могут быть раскрыты на интервью.</li>
+        <li>Технические детали в ограниченном объеме могу раскрыть на интервью.</li>
       </ul>
     </section>
 
@@ -299,4 +330,5 @@
     </section>
   </main>
 </body>
+
 </html>
